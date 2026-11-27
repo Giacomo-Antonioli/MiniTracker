@@ -21,4 +21,6 @@ export const paintBoxes: Dict = {
   'Not in a box': ['Non in una scatola', 'No está en una caja', 'In keiner Box', 'Pas dans une boîte', '不在盒子里'],
   'Paints kept here ({{n}})': ['Colori conservati qui ({{n}})', 'Pinturas guardadas aquí ({{n}})', 'Hier aufbewahrte Farben ({{n}})', 'Peintures rangées ici ({{n}})', '存放于此的颜料（{{n}}）'],
   'Paints here': ['Colori qui', 'Pinturas aquí', 'Farben hier', 'Peintures ici', '此处的颜料'],
+  'Equivalent paints': ['Colori equivalenti', 'Pinturas equivalentes', 'Äquivalente Farben', 'Peintures équivalentes', '等效颜料'],
+  'From published conversion charts. Close substitutes, not identical: swatch first.': ['Da tabelle di conversione pubblicate. Sostituti vicini, non identici: prova prima.', 'De tablas de conversión publicadas. Sustitutos cercanos, no idénticos: prueba antes.', 'Aus veröffentlichten Umrechnungstabellen. Nahe Ersatzfarben, nicht identisch: erst testen.', 'Issu de tableaux de conversion publiés. Substituts proches, pas identiques : faites un essai.', '来自已发布的换算表。是相近的替代品而非完全相同：请先试色。'],
 }

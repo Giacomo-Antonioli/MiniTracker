@@ -4,6 +4,9 @@ All notable changes to MiniTracker. Format based on [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+### Added
+- Paint panel: *Equivalent paints*. A Citadel Base, Layer or Shade paint shows its closest Vallejo Game Color, Vallejo Model Color and Army Painter matches from the published Warhammer Guild conversion chart (and the other way round, from any of those paints). Click one to open it. Rebuild the data with `npm run paints:conversion`.
+
 ## [0.30.0] - 2026-11-15
 
 ### Added

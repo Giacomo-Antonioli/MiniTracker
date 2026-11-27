@@ -99,6 +99,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
+## Paint equivalents
+
+The Citadel to Vallejo and Army Painter matches come from the conversion chart published by
+[Warhammer Guild](https://warhammerguild.com/guides/paint-conversion-chart/), itself compiled from The Army Painter's
+chart and community charts. Only the pairings are used (`tools/paints/conversion-source.json`). Please check the
+site's terms before redistributing.
+
 ## Unit catalogue
 
 Not included. Each user's browser downloads it from [BSData](https://github.com/BSData/wh40k-10e).
