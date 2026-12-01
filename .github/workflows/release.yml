@@ -76,7 +76,7 @@ jobs:
       - run: npm ci
       # Builds, signs the update files with the updater key (repo secret) and uploads the installers plus
       # latest.json, which installed apps check for updates (#168). Without the secret it fails loudly.
-      - uses: tauri-apps/tauri-action@v0
+      - uses: tauri-apps/tauri-action@v1
         env:
           GITHUB_TOKEN: ${{ github.token }}
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
