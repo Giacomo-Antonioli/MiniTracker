@@ -25,7 +25,7 @@ jobs:
         with: { node-version: 24, cache: npm }
       - run: npm ci
       # tsc -b is incremental: restoring its build info means only changed files are rechecked.
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: node_modules/.tmp
           key: tsbuildinfo-${{ runner.os }}-${{ hashFiles('package-lock.json') }}-${{ github.sha }}
@@ -63,7 +63,7 @@ jobs:
       - run: npm ci
       - id: pw
         run: echo "version=$(npx playwright --version | awk '{print $2}')" >> "$GITHUB_OUTPUT"
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: browsers
         with:
           path: ~/.cache/ms-playwright
